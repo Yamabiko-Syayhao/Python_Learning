@@ -15,7 +15,20 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2acb38ad-8823-4e8e-a626-259e87840cd2" name="更改" comment="" />
+    <list default="true" id="2acb38ad-8823-4e8e-a626-259e87840cd2" name="更改" comment="">
+      <change afterPath="$PROJECT_DIR$/../../.idea/08langchain.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../.idea/09-websockets.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../.idea/09rag.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../.idea/fastapi-project.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../.idea/flaskproject.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../.idea/hello-demo.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../.idea/pythonproject.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../09RAG/.idea/dataSources.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../hello-demo/.idea/hello-demo.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../09RAG/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/../09RAG/pyproject.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../09RAG/uv.lock" beforeDir="false" afterPath="$PROJECT_DIR$/../09RAG/uv.lock" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -202,7 +215,7 @@
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
     &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.ide.settings.notifications&quot;,
     &quot;ts.external.directory.path&quot;: &quot;C:\\Users\\asasslh11\\AppData\\Local\\JetBrains\\PyCharm2026.3\\ts-go-native-preview\\v7.1.0-dev.jetbrains.20261006.2\\node_modules\\@typescript\\typescript-win32-x64\\lib&quot;
   },
   &quot;keyToStringList&quot;: {
@@ -392,6 +405,8 @@
       <workItem from="1794789266899" duration="19453000" />
       <workItem from="1794813667266" duration="4026000" />
       <workItem from="1794817742670" duration="828000" />
+      <workItem from="1796120805163" duration="910000" />
+      <workItem from="1796173209966" duration="59000" />
     </task>
     <task id="LOCAL-00001" summary="修改llm配置">
       <option name="closed" value="true" />

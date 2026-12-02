@@ -51,3 +51,6 @@ src/poppler-26.02.0
 /src/01-RAG简介/RAG认知与项目实践.pptx
 /src/02文档处理工程化/07-Unstructured/hf-cache/hub/models--unstructuredio--yolo_x_layout/snapshots/7680d6f857780bcf8d49916aa2e8881bd49dee3e/yolox_l0.05.onnx
 /src/02文档处理工程化/07-Unstructured/hf-cache/xet/logs/xet_20261124T110909641+0800_33544.log
+/src/04VectorDB/hf-cache/
+/src/04VectorDB/chroma_db/
+/src/04VectorDB/chroma_data/
