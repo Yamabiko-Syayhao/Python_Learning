@@ -6,6 +6,11 @@
       <excludeFolder url="file://$MODULE_DIR$/00传统开发/09RAG/.venv" />
       <excludeFolder url="file://$MODULE_DIR$/00传统开发/09RAG/src/dataset" />
       <excludeFolder url="file://$MODULE_DIR$/00传统开发/09RAG/src/poppler-26.02.0" />
+      <excludeFolder url="file://$MODULE_DIR$/00传统开发/09RAG/.idea/dataSources" />
+      <excludeFolder url="file://$MODULE_DIR$/00传统开发/09RAG/src/04VectorDB/chroma_data" />
+      <excludeFolder url="file://$MODULE_DIR$/00传统开发/09RAG/src/04VectorDB/chroma_db" />
+      <excludeFolder url="file://$MODULE_DIR$/00传统开发/09RAG/src/04VectorDB/hf-cache" />
+      <excludeFolder url="file://$MODULE_DIR$/00传统开发/09RAG/src/05Retriever/hf-cache" />
     </content>
     <orderEntry type="jdk" jdkName="S:\目前课上进度\PythonProject\00传统开发\09RAG\.venv" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />
