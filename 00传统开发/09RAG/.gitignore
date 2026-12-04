@@ -54,3 +54,6 @@ src/poppler-26.02.0
 /src/04VectorDB/hf-cache/
 /src/04VectorDB/chroma_db/
 /src/04VectorDB/chroma_data/
+/src/05Retriever/hf-cache/
+src/04VectorDB/faiss_index.index
+src/04VectorDB/index_ivfpq.index
